@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+Duplicate match records,Drop exact/key duplicates on match_id keeping first,2
+Duplicate delivery records,Drop duplicates on delivery_id keeping first,30
+Inconsistent/legacy team names,"Strip whitespace and map legacy names (e.g., RCB/DC)",84
+Inconsistent date formats,Parse mixed DD-MM-YYYY & YYYY/MM/DD into ISO YYYY-MM-DD,41
+Missing city values in matches,Impute missing city using venue-to-city lookup dictionary,5
+Inconsistent player name casing/whitespace,Trim whitespace and map to canonical player spelling,28
+Out-of-range over numbers (<1 or >20),"Forward-fill from prior delivery in inning and clip to [1, 20]",10
+Missing ball numbers in deliveries,Reconstruct missing ball index via sequential cumcount per over,25
+Missing extra_type / dismissal_kind flags,Impute NaN values to 'none' for consistent aggregation,100
+Invalid batsman_runs (<0 or >6),"Clip batsman_runs to [0, 6] and recompute total_runs = batsman + extra",14

@@ -1,0 +1,73 @@
+player_id,player_name,primary_role,batting_style,bowling_style,nationality
+1,Abdul Samad,Batsman,Right-hand bat,Legbreak,India
+2,Abhishek Sharma,All-Rounder,Left-hand bat,Slow left-arm orthodox,India
+3,Aiden Markram,Batsman,Right-hand bat,Right-arm offbreak,South Africa
+4,Ajinkya Rahane,Batsman,Right-hand bat,Right-arm medium,India
+5,Andre Russell,All-Rounder,Right-hand bat,Right-arm fast,West Indies
+6,Anrich Nortje,Bowler,Right-hand bat,Right-arm fast,South Africa
+7,Axar Patel,All-Rounder,Left-hand bat,Slow left-arm orthodox,India
+8,Bhuvneshwar Kumar,Bowler,Right-hand bat,Right-arm medium,India
+9,Cameron Green,All-Rounder,Right-hand bat,Right-arm fast-medium,Australia
+10,David Miller,Batsman,Left-hand bat,Right-arm offbreak,South Africa
+11,David Warner,Batsman,Left-hand bat,Legbreak,Australia
+12,Deepak Chahar,Bowler,Right-hand bat,Right-arm medium,India
+13,Devon Conway,Batsman,Left-hand bat,None,New Zealand
+14,Dhruv Jurel,Wicket-Keeper,Right-hand bat,None,India
+15,Dinesh Karthik,Wicket-Keeper,Right-hand bat,None,India
+16,Faf du Plessis,Batsman,Right-hand bat,Legbreak,South Africa
+17,Gerald Coetzee,Bowler,Right-hand bat,Right-arm fast,South Africa
+18,Glenn Maxwell,All-Rounder,Right-hand bat,Right-arm offbreak,Australia
+19,Hardik Pandya,All-Rounder,Right-hand bat,Right-arm medium-fast,India
+20,Heinrich Klaasen,Wicket-Keeper,Right-hand bat,None,South Africa
+21,Ishan Kishan,Wicket-Keeper,Left-hand bat,None,India
+22,Jasprit Bumrah,Bowler,Right-hand bat,Right-arm fast,India
+23,Jos Buttler,Wicket-Keeper,Right-hand bat,None,England
+24,Karn Sharma,Bowler,Left-hand bat,Legbreak googly,India
+25,Khaleel Ahmed,Bowler,Right-hand bat,Left-arm fast-medium,India
+26,Kuldeep Yadav,Bowler,Left-hand bat,Left-arm wrist-spin,India
+27,MS Dhoni,Wicket-Keeper,Right-hand bat,Right-arm medium,India
+28,Maheesh Theekshana,Bowler,Right-hand bat,Right-arm offbreak,Sri Lanka
+29,Matheesha Pathirana,Bowler,Right-hand bat,Right-arm fast,Sri Lanka
+30,Mitchell Marsh,All-Rounder,Right-hand bat,Right-arm medium,Australia
+31,Mitchell Starc,Bowler,Left-hand bat,Left-arm fast,Australia
+32,Mohammed Shami,Bowler,Right-hand bat,Right-arm fast,India
+33,Mohammed Siraj,Bowler,Right-hand bat,Right-arm fast,India
+34,Mohit Sharma,Bowler,Right-hand bat,Right-arm medium,India
+35,Nitish Kumar Reddy,All-Rounder,Right-hand bat,Right-arm medium,India
+36,Nitish Rana,Batsman,Left-hand bat,Right-arm offbreak,India
+37,Pat Cummins,Bowler,Right-hand bat,Right-arm fast,Australia
+38,Phil Salt,Wicket-Keeper,Right-hand bat,None,England
+39,Piyush Chawla,Bowler,Left-hand bat,Legbreak googly,India
+40,Prithvi Shaw,Batsman,Right-hand bat,Right-arm offbreak,India
+41,Rahul Tewatia,All-Rounder,Left-hand bat,Legbreak,India
+42,Rajat Patidar,Batsman,Right-hand bat,Right-arm offbreak,India
+43,Rashid Khan,Bowler,Right-hand bat,Legbreak googly,Afghanistan
+44,Ravichandran Ashwin,All-Rounder,Right-hand bat,Right-arm offbreak,India
+45,Ravindra Jadeja,All-Rounder,Left-hand bat,Slow left-arm orthodox,India
+46,Rinku Singh,Batsman,Left-hand bat,Right-arm offbreak,India
+47,Rishabh Pant,Wicket-Keeper,Left-hand bat,None,India
+48,Riyan Parag,All-Rounder,Right-hand bat,Legbreak,India
+49,Rohit Sharma,Batsman,Right-hand bat,Right-arm offbreak,India
+50,Ruturaj Gaikwad,Batsman,Right-hand bat,Right-arm offbreak,India
+51,Sai Sudharsan,Batsman,Left-hand bat,Legbreak,India
+52,Sanju Samson,Wicket-Keeper,Right-hand bat,None,India
+53,Shimron Hetmyer,Batsman,Left-hand bat,None,West Indies
+54,Shivam Dube,All-Rounder,Left-hand bat,Right-arm medium,India
+55,Shreyas Iyer,Batsman,Right-hand bat,Legbreak googly,India
+56,Shubman Gill,Batsman,Right-hand bat,Right-arm offbreak,India
+57,Sunil Narine,All-Rounder,Left-hand bat,Right-arm offbreak,West Indies
+58,Suryakumar Yadav,Batsman,Right-hand bat,Right-arm medium,India
+59,T Natarajan,Bowler,Left-hand bat,Left-arm medium,India
+60,Tilak Varma,Batsman,Left-hand bat,Right-arm offbreak,India
+61,Tim David,Batsman,Right-hand bat,Right-arm offbreak,Australia
+62,Travis Head,Batsman,Left-hand bat,Right-arm offbreak,Australia
+63,Trent Boult,Bowler,Right-hand bat,Left-arm fast-medium,New Zealand
+64,Tristan Stubbs,Batsman,Right-hand bat,Right-arm offbreak,South Africa
+65,Varun Chakaravarthy,Bowler,Right-hand bat,Legbreak googly,India
+66,Venkatesh Iyer,All-Rounder,Left-hand bat,Right-arm medium,India
+67,Vijay Shankar,All-Rounder,Right-hand bat,Right-arm medium,India
+68,Virat Kohli,Batsman,Right-hand bat,Right-arm medium,India
+69,Wriddhiman Saha,Wicket-Keeper,Right-hand bat,None,India
+70,Yash Dayal,Bowler,Left-hand bat,Left-arm fast-medium,India
+71,Yashasvi Jaiswal,Batsman,Left-hand bat,Legbreak,India
+72,Yuzvendra Chahal,Bowler,Right-hand bat,Legbreak googly,India

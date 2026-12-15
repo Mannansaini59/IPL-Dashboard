@@ -1,0 +1,138 @@
+{
+  "total_matches": 70,
+  "total_seasons": 5,
+  "total_players": 72,
+  "total_deliveries": 15956,
+  "total_runs_scored": 23441,
+  "total_wickets": 717,
+  "total_sixes": 1041,
+  "total_fours": 1899,
+  "overall_run_rate": 9.21,
+  "top_batter": {
+    "player_name": "Rohit Sharma",
+    "runs": 918,
+    "batting_average": 65.57,
+    "strike_rate": 168.13
+  },
+  "top_bowler": {
+    "player_name": "Sunil Narine",
+    "wickets": 30,
+    "economy_rate": 8.6
+  },
+  "orange_cap_by_season": [
+    {
+      "season_year": 2020,
+      "player_name": "David Miller",
+      "batsman_runs": 262
+    },
+    {
+      "season_year": 2021,
+      "player_name": "Ruturaj Gaikwad",
+      "batsman_runs": 257
+    },
+    {
+      "season_year": 2022,
+      "player_name": "Rohit Sharma",
+      "batsman_runs": 282
+    },
+    {
+      "season_year": 2023,
+      "player_name": "Sai Sudharsan",
+      "batsman_runs": 250
+    },
+    {
+      "season_year": 2024,
+      "player_name": "Ruturaj Gaikwad",
+      "batsman_runs": 309
+    }
+  ],
+  "purple_cap_by_season": [
+    {
+      "season_year": 2020,
+      "player_name": "Anrich Nortje",
+      "is_bowler_wicket": 9
+    },
+    {
+      "season_year": 2021,
+      "player_name": "Yuzvendra Chahal",
+      "is_bowler_wicket": 8
+    },
+    {
+      "season_year": 2022,
+      "player_name": "Mitchell Starc",
+      "is_bowler_wicket": 8
+    },
+    {
+      "season_year": 2023,
+      "player_name": "Rashid Khan",
+      "is_bowler_wicket": 12
+    },
+    {
+      "season_year": 2024,
+      "player_name": "Trent Boult",
+      "is_bowler_wicket": 12
+    }
+  ],
+  "sample_5_players": [
+    {
+      "player_name": "Virat Kohli",
+      "innings": 19,
+      "dismissals": 16,
+      "not_outs": 3,
+      "runs": 760,
+      "balls_faced": 489,
+      "batting_average": 47.5,
+      "strike_rate": 155.42,
+      "wickets": 0,
+      "economy_rate": 0.0
+    },
+    {
+      "player_name": "Rohit Sharma",
+      "innings": 17,
+      "dismissals": 14,
+      "not_outs": 3,
+      "runs": 918,
+      "balls_faced": 546,
+      "batting_average": 65.57,
+      "strike_rate": 168.13,
+      "wickets": 0,
+      "economy_rate": 0.0
+    },
+    {
+      "player_name": "MS Dhoni",
+      "innings": 14,
+      "dismissals": 4,
+      "not_outs": 10,
+      "runs": 560,
+      "balls_faced": 303,
+      "batting_average": 140.0,
+      "strike_rate": 184.82,
+      "wickets": 0,
+      "economy_rate": 0.0
+    },
+    {
+      "player_name": "Jasprit Bumrah",
+      "innings": 10,
+      "dismissals": 6,
+      "not_outs": 4,
+      "runs": 71,
+      "balls_faced": 81,
+      "batting_average": 11.83,
+      "strike_rate": 87.65,
+      "wickets": 26,
+      "economy_rate": 9.18
+    },
+    {
+      "player_name": "Rashid Khan",
+      "innings": 10,
+      "dismissals": 6,
+      "not_outs": 4,
+      "runs": 71,
+      "balls_faced": 72,
+      "batting_average": 11.83,
+      "strike_rate": 98.61,
+      "wickets": 27,
+      "economy_rate": 8.65
+    }
+  ]
+}

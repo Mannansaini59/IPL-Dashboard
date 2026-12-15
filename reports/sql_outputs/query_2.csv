@@ -1,0 +1,16 @@
+dense_rank_wickets,standard_rank_wickets,player_name,primary_role,matches_bowled,legal_balls,overs_bowled,runs_conceded,wickets,economy_rate,bowling_average
+1,1,Sunil Narine,All-Rounder,19,431,71.8,618,30,8.6,20.6
+2,2,Trent Boult,Bowler,16,415,69.2,620,28,8.96,22.14
+3,3,Rashid Khan,Bowler,20,444,74.0,640,27,8.65,23.7
+4,4,Mohammed Shami,Bowler,20,430,71.7,595,26,8.3,22.88
+4,4,Jasprit Bumrah,Bowler,17,460,76.7,704,26,9.18,27.08
+5,6,Mitchell Starc,Bowler,19,395,65.8,545,24,8.28,22.71
+5,6,Khaleel Ahmed,Bowler,16,330,55.0,472,24,8.58,19.67
+5,6,Yuzvendra Chahal,Bowler,16,431,71.8,648,24,9.02,27.0
+6,9,Venkatesh Iyer,All-Rounder,19,421,70.2,634,23,9.04,27.57
+7,10,T Natarajan,Bowler,17,344,57.3,509,21,8.88,24.24
+7,10,Hardik Pandya,All-Rounder,17,477,79.5,721,21,9.07,34.33
+7,10,Vijay Shankar,All-Rounder,20,455,75.8,689,21,9.09,32.81
+8,13,Mohit Sharma,Bowler,20,422,70.3,624,20,8.87,31.2
+9,14,Riyan Parag,All-Rounder,16,450,75.0,668,19,8.91,35.16
+9,14,Anrich Nortje,Bowler,16,314,52.3,481,19,9.19,25.32

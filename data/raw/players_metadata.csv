@@ -1,0 +1,73 @@
+player_name,team_code,primary_role,batting_style,bowling_style,nationality
+Rohit Sharma,MI,Batsman,Right-hand bat,Right-arm offbreak,India
+Suryakumar Yadav,MI,Batsman,Right-hand bat,Right-arm medium,India
+Ishan Kishan,MI,Wicket-Keeper,Left-hand bat,None,India
+Tilak Varma,MI,Batsman,Left-hand bat,Right-arm offbreak,India
+Hardik Pandya,MI,All-Rounder,Right-hand bat,Right-arm medium-fast,India
+Tim David,MI,Batsman,Right-hand bat,Right-arm offbreak,Australia
+Jasprit Bumrah,MI,Bowler,Right-hand bat,Right-arm fast,India
+Piyush Chawla,MI,Bowler,Left-hand bat,Legbreak googly,India
+Gerald Coetzee,MI,Bowler,Right-hand bat,Right-arm fast,South Africa
+Ruturaj Gaikwad,CSK,Batsman,Right-hand bat,Right-arm offbreak,India
+Devon Conway,CSK,Batsman,Left-hand bat,None,New Zealand
+Ajinkya Rahane,CSK,Batsman,Right-hand bat,Right-arm medium,India
+Shivam Dube,CSK,All-Rounder,Left-hand bat,Right-arm medium,India
+MS Dhoni,CSK,Wicket-Keeper,Right-hand bat,Right-arm medium,India
+Ravindra Jadeja,CSK,All-Rounder,Left-hand bat,Slow left-arm orthodox,India
+Deepak Chahar,CSK,Bowler,Right-hand bat,Right-arm medium,India
+Matheesha Pathirana,CSK,Bowler,Right-hand bat,Right-arm fast,Sri Lanka
+Maheesh Theekshana,CSK,Bowler,Right-hand bat,Right-arm offbreak,Sri Lanka
+Virat Kohli,RCB,Batsman,Right-hand bat,Right-arm medium,India
+Faf du Plessis,RCB,Batsman,Right-hand bat,Legbreak,South Africa
+Rajat Patidar,RCB,Batsman,Right-hand bat,Right-arm offbreak,India
+Glenn Maxwell,RCB,All-Rounder,Right-hand bat,Right-arm offbreak,Australia
+Cameron Green,RCB,All-Rounder,Right-hand bat,Right-arm fast-medium,Australia
+Dinesh Karthik,RCB,Wicket-Keeper,Right-hand bat,None,India
+Mohammed Siraj,RCB,Bowler,Right-hand bat,Right-arm fast,India
+Yash Dayal,RCB,Bowler,Left-hand bat,Left-arm fast-medium,India
+Karn Sharma,RCB,Bowler,Left-hand bat,Legbreak googly,India
+Phil Salt,KKR,Wicket-Keeper,Right-hand bat,None,England
+Sunil Narine,KKR,All-Rounder,Left-hand bat,Right-arm offbreak,West Indies
+Shreyas Iyer,KKR,Batsman,Right-hand bat,Legbreak googly,India
+Venkatesh Iyer,KKR,All-Rounder,Left-hand bat,Right-arm medium,India
+Nitish Rana,KKR,Batsman,Left-hand bat,Right-arm offbreak,India
+Rinku Singh,KKR,Batsman,Left-hand bat,Right-arm offbreak,India
+Andre Russell,KKR,All-Rounder,Right-hand bat,Right-arm fast,West Indies
+Mitchell Starc,KKR,Bowler,Left-hand bat,Left-arm fast,Australia
+Varun Chakaravarthy,KKR,Bowler,Right-hand bat,Legbreak googly,India
+Shubman Gill,GT,Batsman,Right-hand bat,Right-arm offbreak,India
+Sai Sudharsan,GT,Batsman,Left-hand bat,Legbreak,India
+Wriddhiman Saha,GT,Wicket-Keeper,Right-hand bat,None,India
+David Miller,GT,Batsman,Left-hand bat,Right-arm offbreak,South Africa
+Rahul Tewatia,GT,All-Rounder,Left-hand bat,Legbreak,India
+Vijay Shankar,GT,All-Rounder,Right-hand bat,Right-arm medium,India
+Rashid Khan,GT,Bowler,Right-hand bat,Legbreak googly,Afghanistan
+Mohammed Shami,GT,Bowler,Right-hand bat,Right-arm fast,India
+Mohit Sharma,GT,Bowler,Right-hand bat,Right-arm medium,India
+Yashasvi Jaiswal,RR,Batsman,Left-hand bat,Legbreak,India
+Jos Buttler,RR,Wicket-Keeper,Right-hand bat,None,England
+Sanju Samson,RR,Wicket-Keeper,Right-hand bat,None,India
+Riyan Parag,RR,All-Rounder,Right-hand bat,Legbreak,India
+Shimron Hetmyer,RR,Batsman,Left-hand bat,None,West Indies
+Dhruv Jurel,RR,Wicket-Keeper,Right-hand bat,None,India
+Ravichandran Ashwin,RR,All-Rounder,Right-hand bat,Right-arm offbreak,India
+Yuzvendra Chahal,RR,Bowler,Right-hand bat,Legbreak googly,India
+Trent Boult,RR,Bowler,Right-hand bat,Left-arm fast-medium,New Zealand
+David Warner,DC,Batsman,Left-hand bat,Legbreak,Australia
+Prithvi Shaw,DC,Batsman,Right-hand bat,Right-arm offbreak,India
+Rishabh Pant,DC,Wicket-Keeper,Left-hand bat,None,India
+Tristan Stubbs,DC,Batsman,Right-hand bat,Right-arm offbreak,South Africa
+Axar Patel,DC,All-Rounder,Left-hand bat,Slow left-arm orthodox,India
+Mitchell Marsh,DC,All-Rounder,Right-hand bat,Right-arm medium,Australia
+Kuldeep Yadav,DC,Bowler,Left-hand bat,Left-arm wrist-spin,India
+Khaleel Ahmed,DC,Bowler,Right-hand bat,Left-arm fast-medium,India
+Anrich Nortje,DC,Bowler,Right-hand bat,Right-arm fast,South Africa
+Travis Head,SRH,Batsman,Left-hand bat,Right-arm offbreak,Australia
+Abhishek Sharma,SRH,All-Rounder,Left-hand bat,Slow left-arm orthodox,India
+Aiden Markram,SRH,Batsman,Right-hand bat,Right-arm offbreak,South Africa
+Heinrich Klaasen,SRH,Wicket-Keeper,Right-hand bat,None,South Africa
+Nitish Kumar Reddy,SRH,All-Rounder,Right-hand bat,Right-arm medium,India
+Abdul Samad,SRH,Batsman,Right-hand bat,Legbreak,India
+Pat Cummins,SRH,Bowler,Right-hand bat,Right-arm fast,Australia
+Bhuvneshwar Kumar,SRH,Bowler,Right-hand bat,Right-arm medium,India
+T Natarajan,SRH,Bowler,Left-hand bat,Left-arm medium,India

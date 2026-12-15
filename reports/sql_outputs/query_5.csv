@@ -1,0 +1,26 @@
+player_name,season_year,season_runs,prev_season_runs,yoy_delta
+MS Dhoni,2020,109,,
+MS Dhoni,2021,139,109.0,30.0
+MS Dhoni,2022,226,139.0,87.0
+MS Dhoni,2023,3,226.0,-223.0
+MS Dhoni,2024,83,3.0,80.0
+Rohit Sharma,2020,111,,
+Rohit Sharma,2021,164,111.0,53.0
+Rohit Sharma,2022,282,164.0,118.0
+Rohit Sharma,2023,179,282.0,-103.0
+Rohit Sharma,2024,182,179.0,3.0
+Shubman Gill,2020,115,,
+Shubman Gill,2021,71,115.0,-44.0
+Shubman Gill,2022,237,71.0,166.0
+Shubman Gill,2023,202,237.0,-35.0
+Shubman Gill,2024,220,202.0,18.0
+Suryakumar Yadav,2020,56,,
+Suryakumar Yadav,2021,80,56.0,24.0
+Suryakumar Yadav,2022,167,80.0,87.0
+Suryakumar Yadav,2023,206,167.0,39.0
+Suryakumar Yadav,2024,72,206.0,-134.0
+Virat Kohli,2020,199,,
+Virat Kohli,2021,173,199.0,-26.0
+Virat Kohli,2022,69,173.0,-104.0
+Virat Kohli,2023,135,69.0,66.0
+Virat Kohli,2024,184,135.0,49.0

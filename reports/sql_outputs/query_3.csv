@@ -1,0 +1,6 @@
+player_name,primary_role,innings,dismissals,not_outs,total_runs,balls_faced,batting_average,strike_rate,wickets,economy_rate
+Rohit Sharma,Batsman,17,14,3,918,546,65.57,168.13,0,0.0
+Virat Kohli,Batsman,19,16,3,760,489,47.5,155.42,0,0.0
+MS Dhoni,Wicket-Keeper,14,4,10,560,303,140.0,184.82,0,0.0
+Rashid Khan,Bowler,10,6,4,71,72,11.83,98.61,27,8.65
+Jasprit Bumrah,Bowler,10,6,4,71,81,11.83,87.65,26,9.18

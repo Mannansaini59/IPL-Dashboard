@@ -1,0 +1,10 @@
+test_id,test_case,status,details
+T1,No duplicate primary keys,PASS,"Duplicate counts: {'dim_season': 0, 'dim_team': 0, 'dim_player': 0, 'dim_match': 0, 'fact_deliveries': 0}"
+T2,No missing required fields,PASS,"Nulls in fact=0, match=0"
+T3,"Valid value ranges (runs, overs, balls, totals)",PASS,"Invalid counts -> runs=0, overs=0, balls=0, totals=0"
+T4,Referential integrity (fact -> dimension keys),PASS,"Orphans -> match=0, batter=0, bowler=0, team=0"
+T5,Python totals equal SQLite database totals,PASS,"Python(runs=23441, wkts=717, rows=15956) == SQL(runs=23441, wkts=717, rows=15956)"
+T6,5 sample players Python vs SQL stats reconciliation,PASS,"Verified 5 players (Rohit Sharma, Virat Kohli, MS Dhoni, Rashid Khan, Jasprit Bumrah); mismatches=[]"
+T7,Key Test Case: Not-out innings & zero-dismissal average,PASS,"MS Dhoni Innings=14, Outs=4, NotOuts=10, Avg=140.0; 0-out edge case safe=True"
+T8,Key Test Case: Ties in rank (DENSE_RANK vs RANK),PASS,"Tied 500 runs -> dense_rank=[1, 1, 2], standard_rank=[1, 1, 3]"
+T9,Key Test Case: Missing balls repaired & wides excluded from balls faced,PASS,Raw missing balls=25 -> Cleaned nulls=0; wides count as 0 batter balls=True

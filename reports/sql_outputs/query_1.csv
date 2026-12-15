@@ -1,0 +1,16 @@
+dense_rank_runs,standard_rank_runs,player_name,primary_role,innings,dismissals,not_outs,total_runs,balls_faced,batting_average,strike_rate,fours,sixes,dot_balls
+1,1,Rohit Sharma,Batsman,17,14,3,918,546,65.57,168.13,79,45,152
+2,2,Jos Buttler,Wicket-Keeper,16,13,3,870,537,66.92,162.01,70,44,166
+3,3,Shubman Gill,Batsman,20,17,3,845,528,49.71,160.04,72,40,155
+4,4,Virat Kohli,Batsman,19,16,3,760,489,47.5,155.42,69,33,152
+5,5,David Miller,Batsman,19,12,7,754,410,62.83,183.9,48,56,126
+6,6,Ruturaj Gaikwad,Batsman,16,11,5,753,439,68.45,171.53,60,41,111
+7,7,Shivam Dube,All-Rounder,16,12,4,641,402,53.42,159.45,70,25,123
+8,8,Yashasvi Jaiswal,Batsman,16,14,2,617,423,44.07,145.86,52,26,137
+9,9,Phil Salt,Wicket-Keeper,19,16,3,607,427,37.94,142.15,53,23,129
+10,10,Rinku Singh,Batsman,17,6,11,600,320,100.0,187.5,31,47,98
+11,11,Sai Sudharsan,Batsman,20,18,2,581,403,32.28,144.17,49,26,142
+11,11,Suryakumar Yadav,Batsman,17,15,2,581,406,38.73,143.1,38,31,129
+12,13,MS Dhoni,Wicket-Keeper,14,4,10,560,303,140.0,184.82,35,40,82
+13,14,Ishan Kishan,Wicket-Keeper,16,13,3,510,376,39.23,135.64,48,17,136
+14,15,Venkatesh Iyer,All-Rounder,18,15,3,507,364,33.8,139.29,46,20,130

@@ -1,0 +1,21 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / Temp Tool Caches
+.ipynb_checkpoints/
+.mplconfig/
+.jupyter_tmp/
+.streamlit_tmp/
+
+# Local SQLite database (regenerated via src/03_load_sql.py)
+# Keep commented if you want DB tracked, or uncomment to keep repo lightweight:
+# data/ipl_analytics.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
