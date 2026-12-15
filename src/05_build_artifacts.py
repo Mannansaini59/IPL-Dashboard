@@ -35,8 +35,8 @@ REPORTS_DIR = ROOT_DIR / "reports"
 CHARTS_DIR = REPORTS_DIR / "charts"
 SQL_OUT_DIR = REPORTS_DIR / "sql_outputs"
 
-GITHUB_REPO_URL = "https://github.com/Mannansaini59/ipl-player-performance-dashboard"
-GITHUB_PAGES_URL = "https://mannansaini59.github.io/ipl-player-performance-dashboard/"
+GITHUB_REPO_URL = "https://github.com/Mannansaini59/IPL-Dashboard"
+GITHUB_PAGES_URL = "https://mannansaini59.github.io/IPL-Dashboard/"
 
 
 def build_data_dictionary_xlsx() -> Path:

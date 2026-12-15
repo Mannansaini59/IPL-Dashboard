@@ -61,4 +61,4 @@ Project No. 21 meets all HCL Tech Data Analytics Program requirements, providing
 
 ## 10. References
 * Kaggle IPL Complete Dataset Schema (`matches.csv`, `deliveries.csv`)
-* GitHub Repository: [https://github.com/Mannansaini59/ipl-player-performance-dashboard](https://github.com/Mannansaini59/ipl-player-performance-dashboard)
+* GitHub Repository: [https://github.com/Mannansaini59/IPL-Dashboard](https://github.com/Mannansaini59/IPL-Dashboard)

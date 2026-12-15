@@ -2,8 +2,8 @@
 
 **Program:** HCL Tech Data Analytics Program  
 **Domain:** Sports & Entertainment  
-**GitHub Repository:** [https://github.com/Mannansaini59/ipl-player-performance-dashboard](https://github.com/Mannansaini59/ipl-player-performance-dashboard)  
-**Live Deployed Dashboard (GitHub Pages):** [https://mannansaini59.github.io/ipl-player-performance-dashboard/](https://mannansaini59.github.io/ipl-player-performance-dashboard/)  
+**GitHub Repository:** [https://github.com/Mannansaini59/IPL-Dashboard](https://github.com/Mannansaini59/IPL-Dashboard)  
+**Live Deployed Dashboard (GitHub Pages):** [https://mannansaini59.github.io/IPL-Dashboard/](https://mannansaini59.github.io/IPL-Dashboard/)  
 **Tech Stack:** Python 3.12 (`pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`), SQLite 3, Oracle SQL, Jupyter Notebook (`.ipynb`), Streamlit, GitHub Pages, `openpyxl`, `python-pptx`, `python-docx`
 
 ---
