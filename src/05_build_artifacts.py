@@ -35,7 +35,8 @@ REPORTS_DIR = ROOT_DIR / "reports"
 CHARTS_DIR = REPORTS_DIR / "charts"
 SQL_OUT_DIR = REPORTS_DIR / "sql_outputs"
 
-GITHUB_REPO_URL = "https://github.com/mannansaini59/ipl-player-performance-dashboard"
+GITHUB_REPO_URL = "https://github.com/Mannansaini59/ipl-player-performance-dashboard"
+GITHUB_PAGES_URL = "https://mannansaini59.github.io/ipl-player-performance-dashboard/"
 
 
 def build_data_dictionary_xlsx() -> Path:
@@ -323,8 +324,9 @@ The system ingests Kaggle-format IPL match and ball-by-ball delivery CSV files (
 
 ## 6. Repository & Submission Links
 * **GitHub Repository:** [{GITHUB_REPO_URL}]({GITHUB_REPO_URL})
+* **Live Deployed Dashboard (GitHub Pages):** [{GITHUB_PAGES_URL}]({GITHUB_PAGES_URL})
 * **Notebook:** `notebooks/Analysis.ipynb`
-* **Interactive App:** `app/streamlit_app.py`
+* **Interactive App:** `app/streamlit_app.py` (local) / `site/index.html` (GitHub Pages)
 * **Presentation:** `docs/IPL_Performance_Deck.pptx`
 """
 

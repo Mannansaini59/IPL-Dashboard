@@ -2,7 +2,9 @@
 
 **Program:** HCL Tech Data Analytics Program  
 **Domain:** Sports & Entertainment  
-**Tech Stack:** Python 3.12 (`pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`), SQLite 3, Oracle SQL, Jupyter Notebook (`.ipynb`), Streamlit, `openpyxl`, `python-pptx`, `python-docx`
+**GitHub Repository:** [https://github.com/Mannansaini59/ipl-player-performance-dashboard](https://github.com/Mannansaini59/ipl-player-performance-dashboard)  
+**Live Deployed Dashboard (GitHub Pages):** [https://mannansaini59.github.io/ipl-player-performance-dashboard/](https://mannansaini59.github.io/ipl-player-performance-dashboard/)  
+**Tech Stack:** Python 3.12 (`pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`), SQLite 3, Oracle SQL, Jupyter Notebook (`.ipynb`), Streamlit, GitHub Pages, `openpyxl`, `python-pptx`, `python-docx`
 
 ---
 
@@ -32,8 +34,12 @@ Raw IPL ball-by-ball cricket datasets often contain duplicate records, legacy fr
 ## 3. Folder Structure
 ```text
 ipl-player-performance-dashboard/
+├── .github/workflows/
+│   └── deploy-pages.yml             # Auto-deploys ./site to GitHub Pages
 ├── app/
 │   └── streamlit_app.py             # Interactive 4-tab Streamlit dashboard
+├── site/
+│   └── index.html                   # Standalone interactive web dashboard (GitHub Pages)
 ├── data/
 │   ├── raw/                         # Raw Kaggle-schema CSVs (matches, deliveries, players_metadata)
 │   ├── clean/                       # Normalized Star-Schema CSVs (dim_*, fact_deliveries)
